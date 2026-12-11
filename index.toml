@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "0ea41923bd5c425e6048a75b344a562a91d3826eb005be70b97a711031806d1e"
+hash = "73007fb8d4345c7882b11e977661c03f364cbdc27a9a3f200011218aa4e1a412"
 metafile = true
 
 [[files]]
@@ -427,6 +427,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "41dbcef15ef38b4d01a5beea3650c79340b538b45f84cecdc002258db0f147e1"
+metafile = true
+
+[[files]]
+file = "mods/skin-restorer.pw.toml"
+hash = "e3dfe4c000edc6abd811a412c132e257755f4a70ec9b779b4bc7053c27fc00e2"
 metafile = true
 
 [[files]]

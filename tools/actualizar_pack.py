@@ -22,8 +22,16 @@ PACK_AUTHOR = "DuJames"
 PACK_VERSION = "1.0.0"
 
 # Mods solo de cliente: el servidor no los instala.
-CLIENT_ONLY = ["sodium", "iris", "ImmediatelyFast", "entityculling", "journeymap", "jei-", "AdvancementPlaques",
+CLIENT_ONLY = ["sodium", "iris", "ImmediatelyFast", "entityculling", "jei-", "AdvancementPlaques",
                "Iceberg", "CraftPresence", "UniLib", "MouseTweaks", "EMIProfessions", "enchdesc"]
+# Mods que solo lleva el servidor (no están en la instancia de Prism).
+SERVER_EXTRA = [
+    {"name": "Skin Restorer", "filename": "skinrestorer-2.4.3+1.21-neoforge.jar",
+     "download": {"url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/NNAoiEfu/skinrestorer-2.4.3%2B1.21-neoforge.jar",
+                  "hash-format": "sha512",
+                  "hash": "740b106749a21ab4ebe2a90d8b2d7ddc32cdd547dc225f62606ad05123f6a13d7022d90625d68dca1746b887f799b52a18abc936411b187aa22c614180c2e186"},
+     "update": {"modrinth": {"mod-id": "ghrZDhGW", "version": "NNAoiEfu"}}},
+]
 # Opcionales (la versión patata los quita): cada jugador elige al actualizar. Por defecto, activados.
 OPTIONAL = {
     "iris": "Shaders (Iris). Quítalo si tu PC va justo.",
@@ -134,6 +142,12 @@ def main():
         else:
             shutil.copy2(os.path.join(MC, "mods", jar), os.path.join(REPO, "mods", jar))
             raw.append(jar)
+
+    for m in SERVER_EXTRA:
+        name = re.sub(r"[^a-z0-9-]+", "-", m["name"].lower()).strip("-") + ".pw.toml"
+        with open(os.path.join(REPO, "mods", name), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(pw_toml(m, "server", None))
+        meta_count += 1
 
     # 3. configs y scripts
     for d in SYNC_DIRS:
