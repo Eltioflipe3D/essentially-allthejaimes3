@@ -301,7 +301,7 @@ metafile = true
 
 [[files]]
 file = "mods/l_enders-cataclysm.pw.toml"
-hash = "79b1d63d9e9d72a8a22b30efddb3d5d8690478192719dacde790dcf65cbc4df9"
+hash = "41daf5a4e3fcf9e2515c4ab95a15b293fb06b0ede107f5c8e47a44bfa8086f02"
 metafile = true
 
 [[files]]
@@ -491,6 +491,16 @@ metafile = true
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "0e79a67a388e8fb9880f0f0c9421968e0836aab1fef9d6f63fb0a4c37e67677f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mandalas-gui-dark-mode.pw.toml"
+hash = "12d1dcce4a00da5e14d42e18769f26a755c383664b2de71c9d1c226c17daa68f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/unofficial-mandalas-gui-dark-mode-mod-compatibility.pw.toml"
+hash = "c7ebe10fabe8e31eae11628cdc2f53dc73e5870aa8b87ca154a3e9fa86f74015"
 metafile = true
 
 [[files]]

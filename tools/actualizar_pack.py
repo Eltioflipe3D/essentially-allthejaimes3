@@ -52,7 +52,7 @@ EXCLUDE = [r"\.before-", r"shop\.skypoly-original", r"ars_nouveau/search_index/"
 PRESERVE = [r"-client\.", r"client\.toml$", r"/client/", r"sodium-options", r"iris\.properties", r"^config/jei/",
             r"voicechat-client", r"MouseTweaks", r"kubejs/config/client"]
 
-MANAGED = ["mods", "config", "kubejs", "defaultconfigs"]
+MANAGED = ["mods", "resourcepacks", "config", "kubejs", "defaultconfigs"]
 
 
 def sha256(path):
@@ -79,7 +79,7 @@ def pw_toml(meta, side, option):
     if mode.startswith("metadata:"):
         out.append(f"mode = {q(mode)}")
     else:
-        out.append(f"url = {q(d['url'])}")
+        out.append(f"url = {q(d['url'].replace(' ', '%20'))}")
     out += [f"hash-format = {q(d['hash-format'])}", f"hash = {q(d['hash'])}"]
     if option:
         out += ["", "[option]", "optional = true", "default = true", f"description = {q(option)}"]
@@ -148,6 +148,17 @@ def main():
         with open(os.path.join(REPO, "mods", name), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(pw_toml(m, "server", None))
         meta_count += 1
+
+    # Resource packs (Mandala's GUI): fichas de Prism, obligatorios en cliente.
+    rp_idx = os.path.join(MC, "resourcepacks", ".index")
+    if os.path.isdir(rp_idx):
+        os.makedirs(os.path.join(REPO, "resourcepacks"), exist_ok=True)
+        for f in sorted(os.listdir(rp_idx)):
+            if f.endswith(".pw.toml"):
+                with open(os.path.join(rp_idx, f), "rb") as fh:
+                    m = tomllib.load(fh)
+                with open(os.path.join(REPO, "resourcepacks", f), "w", encoding="utf-8", newline="\n") as fh:
+                    fh.write(pw_toml(m, "client", None))
 
     # 3. configs y scripts
     for d in SYNC_DIRS:
