@@ -33,7 +33,7 @@ function evEsPermisoServer(stack) {
 }
 
 function evQuitarPermisoFabricado(server, nombre) {
-  let p = server.getPlayer(nombre)
+  let p = server.getPlayerList().getPlayerByName(nombre)
   if (p == null) return
   let menu = p.containerMenu
   let enMano = menu.getCarried()
