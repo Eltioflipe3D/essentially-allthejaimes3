@@ -1,0 +1,12 @@
+name = "Immortal Pets"
+filename = "v2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Rxu0ixrC/versions/kozrJjkB/v2.jar"
+hash-format = "sha512"
+hash = "7c4649ded49028522ec415042a4473a8f180b9e982499665b99bc211d624c0b51731607972a6318d2ef6e64ac0085e10121b6ef67a4df5365d16a0af3578a5f3"
+
+[update.modrinth]
+mod-id = "Rxu0ixrC"
+version = "kozrJjkB"

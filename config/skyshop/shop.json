@@ -1,0 +1,1465 @@
+{
+  "settings": {
+    "offerCycleTicks": 72000,
+    "offerCount": 6,
+    "offerMinDiscount": 25,
+    "offerMaxDiscount": 50,
+    "offerMinStock": 2,
+    "offerMaxStock": 8,
+    "sellResetTicks": 240000,
+    "offerExtraCount": 0,
+    "offerExtraCategory": ""
+  },
+  "categories": [
+    {
+      "name": "Materiales",
+      "icon": "minecraft:iron_ingot",
+      "entries": [
+        {
+          "item": "minecraft:oak_log",
+          "count": 1,
+          "buy": 1,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:coal",
+          "count": 1,
+          "buy": 2,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:redstone",
+          "count": 1,
+          "buy": 3,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:copper_ingot",
+          "count": 1,
+          "buy": 5,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:glowstone_dust",
+          "count": 1,
+          "buy": 5,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:quartz",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:lapis_lazuli",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:amethyst_shard",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:gold_ingot",
+          "count": 1,
+          "buy": 20,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:emerald",
+          "count": 1,
+          "buy": 100,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "minecraft:ancient_debris",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Minerales y básicos"
+        },
+        {
+          "item": "create:zinc_ingot",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Create"
+        },
+        {
+          "item": "mekanism:ingot_osmium",
+          "count": 1,
+          "buy": 20,
+          "sell": 0,
+          "section": "Mekanism"
+        },
+        {
+          "item": "irons_spellbooks:arcane_essence",
+          "count": 1,
+          "buy": 15,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:common_ink",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:blank_rune",
+          "count": 1,
+          "buy": 20,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:magic_cloth",
+          "count": 1,
+          "buy": 25,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:cinder_essence",
+          "count": 1,
+          "buy": 40,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:arcane_ingot",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:pyrium_ingot",
+          "count": 1,
+          "buy": 80,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "irons_spellbooks:mithril_ingot",
+          "count": 1,
+          "buy": 250,
+          "sell": 0,
+          "section": "Iron's Spells"
+        },
+        {
+          "item": "ars_nouveau:blue_archwood_sapling",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:red_archwood_sapling",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:purple_archwood_sapling",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:green_archwood_sapling",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_elemental:yellow_archwood_sapling",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:source_gem",
+          "count": 1,
+          "buy": 15,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:sourcestone",
+          "count": 1,
+          "buy": 10,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:air_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:earth_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:fire_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:water_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:abjuration_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:conjuration_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        },
+        {
+          "item": "ars_nouveau:manipulation_essence",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Ars Nouveau"
+        }
+      ]
+    },
+    {
+      "name": "Esenciales",
+      "icon": "numismatics:bank_terminal",
+      "entries": [
+        {
+          "item": "numismatics:bank_terminal",
+          "count": 1,
+          "buy": 0,
+          "sell": 0,
+          "section": "Esenciales",
+          "limit": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Esenciales",
+          "enchant": "ars_elemental:soulbound",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "name": "Herramientas",
+      "icon": "mekanismtools:diamond_paxel",
+      "entries": [
+        {
+          "item": "mekanismtools:stone_paxel",
+          "count": 1,
+          "buy": 6,
+          "sell": 0,
+          "section": "Paxels"
+        },
+        {
+          "item": "mekanismtools:iron_paxel",
+          "count": 1,
+          "buy": 57,
+          "sell": 0,
+          "section": "Paxels"
+        },
+        {
+          "item": "mekanismtools:gold_paxel",
+          "count": 1,
+          "buy": 113,
+          "sell": 0,
+          "section": "Paxels"
+        },
+        {
+          "item": "mekanismtools:diamond_paxel",
+          "count": 1,
+          "buy": 281,
+          "sell": 0,
+          "section": "Paxels"
+        },
+        {
+          "item": "mekanismtools:osmium_paxel",
+          "count": 1,
+          "buy": 113,
+          "sell": 0,
+          "section": "Paxels"
+        },
+        {
+          "item": "create:wrench",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "De mods"
+        },
+        {
+          "item": "ars_nouveau:dominion_wand",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "De mods"
+        },
+        {
+          "item": "irons_spellbooks:copper_spell_book",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "De mods"
+        },
+        {
+          "item": "irons_spellbooks:inscription_table",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "De mods"
+        },
+        {
+          "item": "mekanism:configurator",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "De mods"
+        }
+      ]
+    },
+    {
+      "name": "Piu piu pistolas",
+      "icon": "scguns:flintlock_pistol",
+      "entries": [
+        {
+          "item": "scguns:flintlock_pistol",
+          "count": 1,
+          "buy": 20,
+          "sell": 0,
+          "section": "Tier básico"
+        },
+        {
+          "item": "scguns:handcannon",
+          "count": 1,
+          "buy": 22,
+          "sell": 0,
+          "section": "Tier básico"
+        },
+        {
+          "item": "scguns:musket",
+          "count": 1,
+          "buy": 24,
+          "sell": 0,
+          "section": "Tier básico"
+        },
+        {
+          "item": "scguns:blunderbuss",
+          "count": 1,
+          "buy": 26,
+          "sell": 0,
+          "section": "Tier básico"
+        },
+        {
+          "item": "scguns:doublet",
+          "count": 1,
+          "buy": 26,
+          "sell": 0,
+          "section": "Tier básico"
+        },
+        {
+          "item": "scguns:bruiser",
+          "count": 1,
+          "buy": 226,
+          "sell": 0,
+          "section": "Tier cobre"
+        },
+        {
+          "item": "scguns:boomstick",
+          "count": 1,
+          "buy": 259,
+          "sell": 0,
+          "section": "Tier cobre"
+        },
+        {
+          "item": "scguns:scrapper",
+          "count": 1,
+          "buy": 282,
+          "sell": 0,
+          "section": "Tier cobre"
+        },
+        {
+          "item": "scguns:llr_director",
+          "count": 1,
+          "buy": 297,
+          "sell": 0,
+          "section": "Tier cobre"
+        },
+        {
+          "item": "scguns:makeshift_rifle",
+          "count": 1,
+          "buy": 327,
+          "sell": 0,
+          "section": "Tier cobre"
+        },
+        {
+          "item": "scguns:rusty_gnat",
+          "count": 1,
+          "buy": 332,
+          "sell": 0,
+          "section": "Tier cobre"
+        },
+        {
+          "item": "scguns:stiletto",
+          "count": 1,
+          "buy": 278,
+          "sell": 0,
+          "section": "Tier hierro tratado"
+        },
+        {
+          "item": "scguns:mokova",
+          "count": 1,
+          "buy": 301,
+          "sell": 0,
+          "section": "Tier hierro tratado"
+        },
+        {
+          "item": "scguns:killer_23",
+          "count": 1,
+          "buy": 413,
+          "sell": 0,
+          "section": "Tier hierro tratado"
+        },
+        {
+          "item": "scguns:mak_mkii",
+          "count": 1,
+          "buy": 429,
+          "sell": 0,
+          "section": "Tier hierro tratado"
+        },
+        {
+          "item": "scguns:kalaskah",
+          "count": 1,
+          "buy": 429,
+          "sell": 0,
+          "section": "Tier hierro tratado"
+        },
+        {
+          "item": "scguns:turnpike",
+          "count": 1,
+          "buy": 481,
+          "sell": 0,
+          "section": "Tier hierro tratado"
+        },
+        {
+          "item": "scguns:grapeshot",
+          "count": 16,
+          "buy": 9,
+          "sell": 0,
+          "section": "Munición"
+        },
+        {
+          "item": "scguns:powder_and_ball",
+          "count": 16,
+          "buy": 14,
+          "sell": 0,
+          "section": "Munición"
+        },
+        {
+          "item": "scguns:ramrod_round",
+          "count": 16,
+          "buy": 33,
+          "sell": 0,
+          "section": "Munición"
+        },
+        {
+          "item": "scguns:compact_copper_round",
+          "count": 16,
+          "buy": 37,
+          "sell": 0,
+          "section": "Munición"
+        },
+        {
+          "item": "scguns:shotgun_shell",
+          "count": 16,
+          "buy": 38,
+          "sell": 0,
+          "section": "Munición"
+        },
+        {
+          "item": "scguns:standard_copper_round",
+          "count": 16,
+          "buy": 40,
+          "sell": 0,
+          "section": "Munición"
+        },
+        {
+          "item": "scguns:krahg_round",
+          "count": 16,
+          "buy": 49,
+          "sell": 0,
+          "section": "Munición"
+        }
+      ]
+    },
+    {
+      "name": "Objetos OP",
+      "icon": "mekanism:mekasuit_helmet",
+      "entries": [
+        {
+          "item": "mekanism:mekasuit_helmet",
+          "count": 1,
+          "buy": 5000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "mekanism:mekasuit_bodyarmor",
+          "count": 1,
+          "buy": 5000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "mekanism:mekasuit_pants",
+          "count": 1,
+          "buy": 5000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "mekanism:mekasuit_boots",
+          "count": 1,
+          "buy": 5000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "mekanism:meka_tool",
+          "count": 1,
+          "buy": 5000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "mekanism:atomic_disassembler",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "mekanism:jetpack",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "ad_astra:tier_3_rocket",
+          "count": 1,
+          "buy": 2000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "ad_astra:tier_4_rocket",
+          "count": 1,
+          "buy": 3000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "sophisticatedbackpacks:netherite_backpack",
+          "count": 1,
+          "buy": 2000,
+          "sell": 0,
+          "section": "Objetos OP"
+        },
+        {
+          "item": "irons_spellbooks:legendary_ink",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Objetos OP"
+        }
+      ]
+    },
+    {
+      "name": "Encantamientos",
+      "icon": "minecraft:enchanted_book",
+      "entries": [
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 700,
+          "sell": 0,
+          "section": "Mending",
+          "enchant": "minecraft:mending",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:protection",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:fire_protection",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:feather_falling",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:blast_protection",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:projectile_protection",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:respiration",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:aqua_affinity",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:thorns",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:depth_strider",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:frost_walker",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:soul_speed",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:swift_sneak",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:sharpness",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:smite",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:bane_of_arthropods",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:knockback",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:fire_aspect",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:looting",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:sweeping_edge",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:efficiency",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:silk_touch",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:unbreaking",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:fortune",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:luck_of_the_sea",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:lure",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:power",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:punch",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:flame",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:infinity",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:multishot",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:quick_charge",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:piercing",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:loyalty",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:impaling",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:riptide",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:channeling",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:density",
+          "level": 5
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:breach",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Vanilla",
+          "enchant": "minecraft:wind_burst",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Ars Nouveau",
+          "enchant": "ars_nouveau:mana_boost",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Ars Nouveau",
+          "enchant": "ars_nouveau:mana_regen",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Ars Nouveau",
+          "enchant": "ars_nouveau:reactive",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Ars Elemental",
+          "enchant": "ars_elemental:mirror_shield",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:accelerator",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:banzai",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:collateral",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:corroded",
+          "level": 4
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:elemental_pop",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:heavy_shot",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:hot_barrel",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:lightweight",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:puncturing",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:quick_hands",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:reclaimed",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:shell_catcher",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 1000,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:trigger_finger",
+          "level": 2
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Scorched Guns",
+          "enchant": "scguns:waterproof",
+          "level": 1
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Create",
+          "enchant": "create:capacity",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Create",
+          "enchant": "create:potato_recovery",
+          "level": 3
+        },
+        {
+          "item": "minecraft:enchanted_book",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Farmer's Delight",
+          "enchant": "farmersdelight:backstabbing",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "name": "Dungeons y mapas y cosas chulas",
+      "icon": "minecraft:ender_eye",
+      "entries": [
+        {
+          "item": "minecraft:ender_eye",
+          "count": 1,
+          "buy": 50,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:abyss_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:flame_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:desert_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:void_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:monstrous_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:mech_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:storm_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "cataclysm:cursed_eye",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Ojos"
+        },
+        {
+          "item": "naturescompass:naturescompass",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Compases"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:trial_chambers",
+          "label": "Vanilla · Cámaras de desafío"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 250,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:monument",
+          "label": "Vanilla · Monumento oceánico"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 200,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:fortress",
+          "label": "Vanilla · Fortaleza del Nether"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:bastion_remnant",
+          "label": "Vanilla · Bastión"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 400,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:mansion",
+          "label": "Vanilla · Mansión del bosque"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 400,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:ancient_city",
+          "label": "Vanilla · Ciudad antigua"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "minecraft:end_city",
+          "label": "Vanilla · Ciudad del End"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "irons_spellbooks:catacombs",
+          "label": "Iron's · Catacumbas"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "irons_spellbooks:evoker_fort",
+          "label": "Iron's · Fuerte del evocador"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "irons_spellbooks:pyromancer_tower",
+          "label": "Iron's · Torre del piromante"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "irons_spellbooks:mountain_tower",
+          "label": "Iron's · Torre de la montaña"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "irons_spellbooks:ice_spider_den",
+          "label": "Iron's · Guarida de la araña de hielo"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "irons_spellbooks:citadel",
+          "label": "Iron's · Ciudadela"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "bosses_of_mass_destruction:lich_tower",
+          "label": "BOMD · Torre del Lich"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "bosses_of_mass_destruction:void_blossom",
+          "label": "BOMD · Flor del vacío"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 600,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "bosses_of_mass_destruction:obsidilith_arena",
+          "label": "BOMD · Arena del Obsidilito"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 600,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "bosses_of_mass_destruction:gauntlet_arena",
+          "label": "BOMD · Arena del Guantelete"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 150,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "scguns:trench",
+          "label": "Scorched · Trinchera"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 250,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "scguns:cog_chambers",
+          "label": "Scorched · Cámaras de engranajes"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "scguns:osgood_lab",
+          "label": "Scorched · Laboratorio de Osgood"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 500,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "scguns:asgharian_citadel",
+          "label": "Scorched · Ciudadela asghariana"
+        },
+        {
+          "item": "minecraft:compass",
+          "count": 1,
+          "buy": 300,
+          "sell": 0,
+          "section": "Compases",
+          "compass": "takesapillage:bastille",
+          "label": "Pillage · Bastilla"
+        }
+      ]
+    }
+  ]
+}

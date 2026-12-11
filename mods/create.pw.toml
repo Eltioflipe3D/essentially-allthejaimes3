@@ -1,0 +1,12 @@
+name = "Create"
+filename = "create-1.21.1-6.0.10.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "0e97e49837bed766e6f28a4c95b04885d6acc353"
+
+[update.curseforge]
+file-id = 7963363
+project-id = 328085
