@@ -695,7 +695,7 @@ hash = "70b1672da4b500a31f1697568184efd9a2699bec5e5ba5323340c7995bbd52f6"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "e794261d5294fa53902793dcf0289e96e75f4853097cac23d0c90f64696eb6b0"
+hash = "4a37d335ce35ae93371aa5e0017d4b48086d4779d751aa6db0ada2001c47503b"
 preserve = true
 
 [[files]]
@@ -1749,6 +1749,14 @@ hash = "7a3ee8108e4f7b7fb3c813de06dddb882e60e82c82c4d4d831e22c6779a31f29"
 [[files]]
 file = "kubejs/server_scripts/05_solo_tienda.js"
 hash = "b3f2f2c981747f6d1b21ac476d5f322ebcf50343e77ce837c2a58ee2f8fb2f66"
+
+[[files]]
+file = "kubejs/server_scripts/06_eventos.js"
+hash = "03e56d4cb8adb2af5273b1805a6458e265dfe78e655fb3afd2661f083a83ed06"
+
+[[files]]
+file = "kubejs/startup_scripts/eventos.js"
+hash = "99cca11e7402a2b81df7bd58b41fa4bbb5fba4cd3cdf6e57a2ba2478320a1500"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
