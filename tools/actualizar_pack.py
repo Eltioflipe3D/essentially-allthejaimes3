@@ -47,7 +47,7 @@ SYNC_DIRS = ["config", "kubejs", "defaultconfigs"]
 EXCLUDE = [r"\.before-", r"shop\.skypoly-original", r"ars_nouveau/search_index/", r"voicechat/username-cache",
            r"voicechat/player-volumes", r"voicechat/category-volumes", r"\.bak$", r"/backups?/", r"\.log$",
            # cosas propias del servidor o con contraseñas: cada máquina tiene la suya
-           r"discord_chat_mod", r"resourceful-config-web", r"voicechat-server\.properties"]
+           r"discord_chat_mod", r"resourceful-config-web", r"config/iris\.properties", r"voicechat-server\.properties"]
 # Configs que cada jugador puede tocar (se instalan la primera vez y no se pisan después).
 PRESERVE = [r"-client\.", r"client\.toml$", r"/client/", r"sodium-options", r"iris\.properties", r"^config/jei/",
             r"voicechat-client", r"MouseTweaks", r"kubejs/config/client"]

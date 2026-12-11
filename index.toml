@@ -718,11 +718,6 @@ file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
-file = "config/iris.properties"
-hash = "0b6d361d08c078ed066849eb2dfff5a9b9baca54a221779954d40f176110818c"
-preserve = true
-
-[[files]]
 file = "config/irons_spellbooks-client.toml"
 hash = "0eb35dca70dcf2a8b9184fe378be5b129ff3ee1fd755edb48e133aa9cfabd794"
 preserve = true
