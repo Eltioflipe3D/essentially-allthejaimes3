@@ -24,6 +24,8 @@ PACK_VERSION = "1.0.0"
 # Mods solo de cliente: el servidor no los instala.
 CLIENT_ONLY = ["sodium", "iris", "ImmediatelyFast", "entityculling", "jei-", "AdvancementPlaques",
                "Iceberg", "CraftPresence", "UniLib", "MouseTweaks", "EMIProfessions", "enchdesc"]
+# Mods solo de servidor que sí están en la instancia de Prism: los clientes no los instalan.
+SERVER_ONLY = ["nomobfarm"]
 # Mods que solo lleva el servidor (no están en la instancia de Prism).
 SERVER_EXTRA = [
     {"name": "Skin Restorer", "filename": "skinrestorer-2.4.3+1.21-neoforge.jar",
@@ -65,6 +67,16 @@ def sha256(path):
 
 def q(s):
     return '"' + str(s).replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def limpiar_voicechat(path):
+    """Quita el micro, los altavoces y el silencio de Jaime: cada jugador elige los suyos."""
+    with open(path, encoding="utf-8") as fh:
+        t = fh.read()
+    for key, val in {"microphone": "", "speaker": "", "muted": "false", "onboarding_finished": "false"}.items():
+        t = re.sub(rf"(?m)^{key}=.*$", f"{key}={val}", t)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(t)
 
 
 def matches(name, prefixes):
@@ -128,7 +140,7 @@ def main():
     for jar in sorted(os.listdir(os.path.join(MC, "mods"))):
         if not jar.endswith(".jar"):
             continue
-        side = "client" if matches(jar, CLIENT_ONLY) else "both"
+        side = "client" if matches(jar, CLIENT_ONLY) else "server" if matches(jar, SERVER_ONLY) else "both"
         option = next((v for k, v in OPTIONAL.items() if jar.lower().startswith(k.lower())), None)
         if jar not in metas:
             m = modrinth_meta(os.path.join(MC, "mods", jar))
@@ -173,6 +185,8 @@ def main():
                 dst = os.path.join(REPO, rel)
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy2(os.path.join(root, f), dst)
+                if f == "voicechat-client.properties":
+                    limpiar_voicechat(dst)
 
     # 4. index.toml
     lines = ['hash-format = "sha256"', ""]
