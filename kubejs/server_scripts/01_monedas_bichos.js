@@ -19,7 +19,7 @@ const YAD_MOB_CHANCE = 0.5
 const YAD_MOB_HP_PER_COIN = 10 // 5 corazones
 // Minutos entre pagos, por jugador. Para añadir otro bicho: 'mod:id': minutos
 const YAD_MOB_COOLDOWN = {
-  'minecraft:warden': 30
+  'minecraft:warden': 10
 }
 const $YadRelics = Java.loadClass('dev.skypoly.skyshop.Relics')
 

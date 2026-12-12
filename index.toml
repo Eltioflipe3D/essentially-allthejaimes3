@@ -1741,7 +1741,7 @@ hash = "67e73e870e3a84f767edbc1f57465e4f6d577097e81e75f5ec2a320124d53d8c"
 
 [[files]]
 file = "kubejs/server_scripts/01_monedas_bichos.js"
-hash = "a35d95319557a5d17b675981bc417bb8b61429ce1f43ce495364d14638be7b34"
+hash = "7fe889a4f7f2459e1402b4c18cd7fc91b4956062b70ff9c1cb055654ac98eb40"
 
 [[files]]
 file = "kubejs/server_scripts/02_monedas_cofres.js"
