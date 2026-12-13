@@ -441,7 +441,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyshop-1.0.0.jar"
-hash = "912b1991989afac64c49203575e337e1dc834f19041b586e2b5d56e7ab9f9540"
+hash = "ddc182579ee55448c085bc8fb165af443b6a20da7a515620d4ae62c9ba178cc5"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -700,7 +700,7 @@ hash = "70b1672da4b500a31f1697568184efd9a2699bec5e5ba5323340c7995bbd52f6"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "cf62d71835c055e11b0ec506823a6c51670c6aab03b76efb65054e701d1765f0"
+hash = "20eceaee6f5d67e1648399002296546db11c33e566fff679b156abd28334bdcf"
 preserve = true
 
 [[files]]
@@ -1706,8 +1706,12 @@ hash = "1ea4410cacf1baa6ee372daf59d4c5989ad944c0eaf26f043d702f13bad204b1"
 preserve = true
 
 [[files]]
+file = "config/skyshop/professions.json"
+hash = "d8258feff7dabe046576fcbd869758c6f0261450c35656913da98e4500040450"
+
+[[files]]
 file = "config/skyshop/shop.json"
-hash = "3f52e85e9f7830d009033a7f5fe66387bc62f4095f728a5ccc188fa94a8fc6cc"
+hash = "539dda40ff641f0f7783dceefdc73371f530448d7333ce7f90b19f72849f6c43"
 
 [[files]]
 file = "config/voicechat/translations.properties"
@@ -1741,11 +1745,11 @@ hash = "67e73e870e3a84f767edbc1f57465e4f6d577097e81e75f5ec2a320124d53d8c"
 
 [[files]]
 file = "kubejs/server_scripts/01_monedas_bichos.js"
-hash = "7fe889a4f7f2459e1402b4c18cd7fc91b4956062b70ff9c1cb055654ac98eb40"
+hash = "73925446a852431cc21f65f4d9cc5ca0a1268fdc5953629c0d3998c3e12fd8b4"
 
 [[files]]
 file = "kubejs/server_scripts/02_monedas_cofres.js"
-hash = "7be69a73a52be2a3a85c55435a4d6da911eaf4539ff277a8fabedec9c3b23631"
+hash = "f5b4cb191f3f66faaea993ebc0cca1e6b56efac93e0d1e966a876a01eeb8fbb1"
 
 [[files]]
 file = "kubejs/server_scripts/03_baneados.js"
@@ -1761,11 +1765,15 @@ hash = "b3f2f2c981747f6d1b21ac476d5f322ebcf50343e77ce837c2a58ee2f8fb2f66"
 
 [[files]]
 file = "kubejs/server_scripts/06_eventos.js"
-hash = "a4e9ab870317279bb44db8df42a49818f7a34b5b687306febac9ff3df44bc890"
+hash = "2f6d7a781c330cd8510a5700ec752134bc33bc16cda048270e48be27970fc4e6"
+
+[[files]]
+file = "kubejs/server_scripts/07_profesiones.js"
+hash = "e007a2540b6fc705432aa6225d64846dcfb84a835908a9898403c0d20cb6ebaf"
 
 [[files]]
 file = "kubejs/startup_scripts/eventos.js"
-hash = "99cca11e7402a2b81df7bd58b41fa4bbb5fba4cd3cdf6e57a2ba2478320a1500"
+hash = "c87d1f98a8d2425db3c858c8863bc260205d0646f260fafd452bcb0b4bab4b33"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

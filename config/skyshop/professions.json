@@ -1,0 +1,378 @@
+{
+  "_nota": "Tras cambiar algo: /skyshop reload. Si cambias un número, cambia también su texto.",
+  "armero_inicial": "George",
+  "valores": {
+    "horas_cambio": 24,
+    "horas_permiso": 48,
+    "max_venta_diaria": 200,
+    "armero_dano_armas": 1.2,
+    "armero_dano_resto": 0.5,
+    "armero_no_gastar": 0.2,
+    "mecanico_dano": 0.7,
+    "constructor_dano": 0.2,
+    "constructor_vida": -6,
+    "ingeniero_dano": 0.7,
+    "ingeniero_alcance": 0.5,
+    "mago_regen": 0.1,
+    "mago_dano_melee": 0.2,
+    "astronauta_gravedad": -0.3,
+    "astronauta_vida": 10,
+    "astronauta_dano_overworld": 0.8,
+    "astronauta_monedas": 2,
+    "cofre_espacial_prob": 0.05,
+    "explorador_velocidad": 0.2,
+    "explorador_monedas": 2,
+    "explorador_escalon": 1,
+    "explorador_rtp_segundos": 30,
+    "explorador_espera_ataque": 2,
+    "explorador_sueldo": 100,
+    "spawner_doble": 0.5,
+    "spawner_monedas": 10,
+    "gladiador_dano": 1.3,
+    "gladiador_velocidad": 1,
+    "gladiador_perder_arma": 0.5,
+    "minero_fortuna": 2,
+    "minero_vida": 6,
+    "minero_exp": 2,
+    "minero_dano_recibido": 1.5,
+    "minero_capa": -20,
+    "cocinero_vida": 20,
+    "cocinero_fortuna": 2,
+    "morado_por_minuto": 5,
+    "prob_maldicion": 0.2
+  },
+  "municion_drops": [
+    "scguns:powder_and_ball",
+    "scguns:grapeshot",
+    "scguns:compact_copper_round",
+    "scguns:standard_copper_round",
+    "scguns:shotgun_shell",
+    "scguns:ramrod_round",
+    "scguns:krahg_round"
+  ],
+  "ingredientes_exoticos": [
+    "farmersdelight:ham",
+    "farmersdelight:bacon",
+    "farmersdelight:minced_beef",
+    "farmersdelight:chicken_cuts",
+    "farmersdelight:cod_slice",
+    "farmersdelight:salmon_slice",
+    "farmersdelight:mutton_chops",
+    "farmersdelight:tomato",
+    "farmersdelight:onion",
+    "farmersdelight:cabbage",
+    "farmersdelight:rice",
+    "farmersdelight:wheat_dough",
+    "farmersdelight:raw_pasta",
+    "farmersdelight:milk_bottle",
+    "farmersdelight:pumpkin_slice"
+  ],
+  "profesiones": [
+    {
+      "id": "armero",
+      "nombre": "Armero",
+      "color": "9AA35B",
+      "icono": "minecraft:crossbow",
+      "plazas": 1,
+      "permiso": "kubejs:permiso_armas",
+      "rol": "Craftea armas y munición. Da permisos para poder usar armas. Jorge dictador abajo dimisión",
+      "habilita": [
+        "Crear el Permiso de armas",
+        "Hacer armas de fuego",
+        "Hacer munición"
+      ],
+      "ventajas": [
+        "+20% de daño con armas de fuego",
+        "20% de no gastar munición"
+      ],
+      "desventajas": [
+        "-50% de daño con todo lo que no sea un arma de fuego"
+      ],
+      "maldicion": "Algunos drops se cambian por munición.",
+      "dinero": "Vende armas y munición a la tienda",
+      "restringe": [
+        "kubejs:permiso_armas"
+      ],
+      "bloques": [
+        "scguns:gun_bench",
+        "scguns:(powered_)?mechanical_press"
+      ]
+    },
+    {
+      "id": "mecanico",
+      "nombre": "Mekánico",
+      "color": "3FB8AF",
+      "icono": "minecraft:redstone",
+      "plazas": 2,
+      "permiso": "kubejs:permiso_minero_digital",
+      "rol": "Craftea y usa máquinas del mekanism. Craftea el permiso para usar el digital miner",
+      "habilita": [
+        "Crear máquinas de Mekanism",
+        "Crear el Permiso de minero digital"
+      ],
+      "ventajas": [
+        "El jetpack no gasta combustible"
+      ],
+      "desventajas": [
+        "Las menas no te sueltan nada",
+        "-30% de daño"
+      ],
+      "maldicion": "Tienes una vida extra oculta (vuelve cuando mueres de verdad), pero al gastarla todo lo que llevas pierde su energía.",
+      "dinero": "Vende recursos enriquecidos a la tienda",
+      "restringe": [
+        "kubejs:permiso_minero_digital",
+        "mekanism:(basic|advanced|elite|ultimate)_\\w+_factory",
+        "mekanism:(digital_miner|antiprotonic_nucleosynthesizer|chemical_crystallizer|chemical_dissolution_chamber|chemical_infuser|chemical_injection_chamber|chemical_oxidizer|chemical_washer|combiner|crusher|dimensional_stabilizer|electric_pump|electrolytic_separator|energized_smelter|enrichment_chamber|fluidic_plenisher|formulaic_assemblicator|fuelwood_heater|isotopic_centrifuge|laser|laser_amplifier|laser_tractor_beam|metallurgic_infuser|modification_station|nutritional_liquifier|oredictionificator|osmium_compressor|painting_machine|pigment_extractor|pigment_mixer|precision_sawmill|pressurized_reaction_chamber|purification_chamber|qio_dashboard|qio_drive_array|qio_exporter|qio_importer|quantum_entangloporter|resistive_heater|robit|rotary_condensentrator|seismic_vibrator|solar_neutron_activator|teleporter|thermal_evaporation_controller|chargepad|sps_casing|sps_port|supercharged_coil|boiler_casing|boiler_valve)",
+        "mekanismgenerators:(?!solar_panel|turbine_blade|module_|reactor_glass)\\w+"
+      ],
+      "bloques": []
+    },
+    {
+      "id": "constructor",
+      "nombre": "Constructor",
+      "color": "FFAA33",
+      "icono": "minecraft:brick",
+      "plazas": 2,
+      "permiso": "",
+      "rol": "Vuelo creativo que más quieres bro brrr",
+      "habilita": [],
+      "ventajas": [
+        "Vuelo creativo"
+      ],
+      "desventajas": [
+        "-80% de daño",
+        "-3 corazones"
+      ],
+      "maldicion": "",
+      "dinero": "Vende materiales decorativos a la tienda",
+      "restringe": [],
+      "bloques": []
+    },
+    {
+      "id": "ingeniero",
+      "nombre": "Ingeniero",
+      "color": "D9A441",
+      "icono": "minecraft:clock",
+      "plazas": 2,
+      "permiso": "",
+      "rol": "El más inteligente, capaz de craftear las máquinas del create, ole",
+      "habilita": [
+        "Crear máquinas de Create"
+      ],
+      "ventajas": [
+        "+50% de rango de interacción"
+      ],
+      "desventajas": [
+        "Los bichos que matas no sueltan dinero",
+        "-30% de daño"
+      ],
+      "maldicion": "No puedes quitarte ni soltar la wrench ni las gafas, ni siquiera al morir.",
+      "dinero": "Vende máquinas de Create a la tienda",
+      "restringe": [
+        "create:mechanical_\\w+",
+        "create:sticky_mechanical_piston",
+        "create:(crushing_wheel|millstone|deployer|spout|item_drain|encased_fan|steam_engine|windmill_bearing|clockwork_bearing|water_wheel|large_water_wheel|cart_assembler|gantry_carriage|rope_pulley|elevator_pulley|hose_pulley|packager|repackager|package_frogport|stock_ticker|stock_link|redstone_requester|factory_gauge|weighted_ejector|rotation_speed_controller|sequenced_gearshift|schematicannon|basin|empty_blaze_burner|track_station|portable_fluid_interface|portable_storage_interface|contraption_controls|controls|sticker|turntable|chain_conveyor)"
+      ],
+      "bloques": []
+    },
+    {
+      "id": "mago",
+      "nombre": "Mago",
+      "color": "7B7BFF",
+      "icono": "minecraft:enchanted_book",
+      "plazas": 2,
+      "permiso": "kubejs:permiso_magia",
+      "rol": "Crea y lanza hechizos, y da permiso a los demás para usarlos.",
+      "habilita": [
+        "Lanzar hechizos",
+        "Crear hechizos",
+        "Usar armadura de mago",
+        "Crear el Permiso de magia"
+      ],
+      "ventajas": [
+        "+10% de regeneración de maná"
+      ],
+      "desventajas": [
+        "-80% de daño cuerpo a cuerpo"
+      ],
+      "maldicion": "Con más de la mitad del maná tienes Prisa. Si no, Debilidad y picas más lento. Cuenta el maná de Iron's y el de Ars: si uno está bajo, mala suerte.",
+      "dinero": "Vende hechizos a la tienda",
+      "restringe": [
+        "kubejs:permiso_magia",
+        "ars_(nouveau|elemental|technica):glyph_\\w+",
+        "irons_spellbooks:scroll"
+      ],
+      "bloques": [
+        "ars_nouveau:scribes_table",
+        "irons_spellbooks:inscription_table",
+        "irons_spellbooks:scroll_forge"
+      ]
+    },
+    {
+      "id": "astronauta",
+      "nombre": "Astronauta",
+      "color": "55AAFF",
+      "icono": "minecraft:firework_rocket",
+      "plazas": 2,
+      "permiso": "kubejs:permiso_espacial",
+      "rol": "Construye los cohetes y decide quién sale del planeta.",
+      "habilita": [
+        "Crear cohetes",
+        "Ir al espacio",
+        "Crear el Permiso espacial"
+      ],
+      "ventajas": [
+        "-30% de gravedad",
+        "+5 corazones",
+        "x2 de monedas en el espacio",
+        "En el espacio aparecen cofres con monedas"
+      ],
+      "desventajas": [
+        "-20% de daño en el Overworld"
+      ],
+      "maldicion": "En el espacio tienes Velocidad y Prisa. En el Overworld, Lentitud.",
+      "dinero": "Vende materiales extraterrestres a la tienda",
+      "restringe": [
+        "kubejs:permiso_espacial",
+        "ad_astra:tier_\\d_rocket"
+      ],
+      "bloques": [
+        "ad_astra:nasa_workbench"
+      ]
+    },
+    {
+      "id": "explorador",
+      "nombre": "Explorador",
+      "color": "55E07A",
+      "icono": "minecraft:compass",
+      "plazas": 2,
+      "permiso": "",
+      "rol": "Explora explora explora sal del pueblo sé libre",
+      "habilita": [],
+      "ventajas": [
+        "+20% de velocidad",
+        "x2 de monedas en cofres",
+        "Subes un bloque sin saltar",
+        "/rtp cada 30 segundos"
+      ],
+      "desventajas": [
+        "2 segundos de espera entre ataques con cualquier arma"
+      ],
+      "maldicion": "En chunks nuevos, los spawners sacan el doble de bichos o explotan en monedas. 50/50.",
+      "dinero": "No vende nada, pero cobra 100 al día",
+      "restringe": [],
+      "bloques": []
+    },
+    {
+      "id": "gladiador",
+      "nombre": "Gladiador",
+      "color": "FF5555",
+      "icono": "minecraft:diamond_sword",
+      "plazas": 2,
+      "permiso": "",
+      "rol": "FORJA ARMAS CON PROPIEDADES ESPECIALES WHAAAT. además mete unos pepinacos increíble gg",
+      "habilita": [
+        "Crear armas de diamante en adelante"
+      ],
+      "ventajas": [
+        "Las armas que creas tienen propiedades especiales",
+        "+30% de daño cuerpo a cuerpo",
+        "x2 de velocidad de ataque"
+      ],
+      "desventajas": [
+        "Las armas de fuego y los hechizos no hacen daño"
+      ],
+      "maldicion": "Al dar un crítico, 50% de que el arma se te caiga al suelo.",
+      "dinero": "Vende armas a la tienda",
+      "restringe": [],
+      "bloques": []
+    },
+    {
+      "id": "minero",
+      "nombre": "Minero",
+      "color": "5FE3E3",
+      "icono": "minecraft:diamond_pickaxe",
+      "plazas": 2,
+      "permiso": "kubejs:decreto_profundidad",
+      "rol": "te gusta minar? pues toma fortuna bro y encima decides quién mina también",
+      "habilita": [
+        "Minar ancient debris",
+        "Fabricar lingotes de netherita",
+        "Crear el Decreto de profundidad"
+      ],
+      "ventajas": [
+        "Fortuna II como mínimo",
+        "Sin daño de caída",
+        "+3 corazones",
+        "+100% de experiencia de las menas"
+      ],
+      "desventajas": [
+        "Recibes +50% de daño",
+        "No puedes llevar armadura encantada"
+      ],
+      "maldicion": "Algunas menas se convierten en otras al picarlas.",
+      "dinero": "Vende minerales a la tienda",
+      "restringe": [
+        "kubejs:decreto_profundidad",
+        "minecraft:netherite_ingot"
+      ],
+      "bloques": []
+    },
+    {
+      "id": "morado",
+      "nombre": "El bicho morado del mario de la wii",
+      "corto": "Bicho morado",
+      "color": "B45CE0",
+      "icono": "",
+      "plazas": 2,
+      "doble": true,
+      "permiso": "",
+      "rol": "mando desconectado para lil bro",
+      "habilita": [],
+      "ventajas": [
+        "Inmortal"
+      ],
+      "desventajas": [
+        "No puedes llevar equipamiento",
+        "No haces daño",
+        "No consigues monedas de cofres ni de bichos",
+        "No puedes abrir cofres de Lootr"
+      ],
+      "maldicion": "",
+      "dinero": "5 monedas por cada minuto q te mantengas vivo (que no es difícil sabes)",
+      "restringe": [],
+      "bloques": []
+    },
+    {
+      "id": "cocinero",
+      "nombre": "Cocinero",
+      "color": "FFE27A",
+      "icono": "minecraft:rabbit_stew",
+      "plazas": 2,
+      "permiso": "",
+      "rol": "Lleva la cocina de Farmer's Delight. Su comida da efectos.",
+      "habilita": [
+        "Crear cosas de Farmer's Delight"
+      ],
+      "ventajas": [
+        "La comida que cocinas tiene propiedades especiales",
+        "+10 corazones",
+        "Fortuna II en los cultivos"
+      ],
+      "desventajas": [
+        "No puedes comer comida de vanilla"
+      ],
+      "maldicion": "Algunos bichos cambian su botín por ingredientes exóticos.",
+      "dinero": "Vende comidas a la tienda",
+      "restringe": [
+        "farmersdelight:\\w+"
+      ],
+      "bloques": [
+        "farmersdelight:cooking_pot",
+        "farmersdelight:cutting_board",
+        "farmersdelight:skillet",
+        "farmersdelight:stove"
+      ]
+    }
+  ]
+}

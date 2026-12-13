@@ -21,13 +21,20 @@ const YAD_CHEST_COINS = [
   ['numismatics:sun', 0.0001, 1, 1]
 ]
 
+const $YadProfCofres = Java.loadClass('dev.skypoly.skyshop.prof.Prof')
+
 // (Rhino: nada de let/const dentro de un try; la lógica va en una función aparte.)
 function yadAddChestCoins(event) {
-  let mod = event.addTableModifier($YadLootType.CHEST)
-  YAD_CHEST_COINS.forEach(row => {
-    let chance = row[1]
-    mod.addLoot(LootEntry.of(row[0]).setCount([row[2], row[3]]).when(c => c.randomChance(chance)))
+  // Los cofres del espacio (vacíos salvo por esto) tiran dos veces cada moneda.
+  let mods = [event.addTableModifier($YadLootType.CHEST), event.addTableModifier('skyshop:chests/space_coins')]
+  mods.forEach(mod => {
+    YAD_CHEST_COINS.forEach(row => {
+      let chance = row[1]
+      mod.addLoot(LootEntry.of(row[0]).setCount([row[2], row[3]]).when(c => c.randomChance(chance)))
+    })
   })
+  // Al final, para que cuente todo: x2 Explorador, x2 Astronauta en el espacio, nada el bicho morado.
+  event.addTableModifier($YadLootType.CHEST).customAction((ctx, loot) => $YadProfCofres.chestCoins(ctx, loot))
 }
 
 LootJS.modifiers(event => {

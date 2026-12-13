@@ -1,6 +1,7 @@
 """
 Genera el pack de packwiz (pack.toml + index.toml + mods/ + config/ + kubejs/) a partir de la
-instancia de Prism "yADIREHISON MODS - v2". Ejecutar desde cualquier sitio:
+instancia de Prism "yADIREHISON MODS - v2 - main pruebas" (nunca de la "cliente", que es la
+personal de Jaime). Ejecutar desde cualquier sitio:
 
     python tools/actualizar_pack.py
 
@@ -13,7 +14,24 @@ import shutil
 import sys
 import tomllib
 
-INSTANCE = r"C:\Users\jaime\AppData\Roaming\PrismLauncher\instances\yADIREHISON MODS - v2"
+INSTANCES = r"C:\Users\jaime\AppData\Roaming\PrismLauncher\instances"
+
+
+def buscar_instancia(nombre):
+    """Carpeta de la instancia por su nombre en Prism (la carpeta puede llamarse de otra forma)."""
+    hits = []
+    for d in os.listdir(INSTANCES):
+        cfg = os.path.join(INSTANCES, d, "instance.cfg")
+        if os.path.isfile(cfg):
+            with open(cfg, encoding="utf-8-sig") as fh:
+                if any(line.rstrip("\r\n") == f"name={nombre}" for line in fh):
+                    hits.append(os.path.join(INSTANCES, d))
+    if len(hits) != 1:
+        raise SystemExit(f"Esperaba una instancia llamada '{nombre}' y hay {len(hits)}: {hits}")
+    return hits[0]
+
+
+INSTANCE = buscar_instancia("yADIREHISON MODS - v2 - main pruebas")
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MC = os.path.join(INSTANCE, "minecraft")
 

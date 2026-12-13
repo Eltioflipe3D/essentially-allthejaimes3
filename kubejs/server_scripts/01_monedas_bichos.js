@@ -19,9 +19,10 @@ const YAD_MOB_CHANCE = 0.5
 const YAD_MOB_HP_PER_COIN = 10 // 5 corazones
 // Minutos entre pagos, por jugador. Para añadir otro bicho: 'mod:id': minutos
 const YAD_MOB_COOLDOWN = {
-  'minecraft:warden': 10
+  'minecraft:warden': 30
 }
 const $YadRelics = Java.loadClass('dev.skypoly.skyshop.Relics')
+const $YadProf = Java.loadClass('dev.skypoly.skyshop.prof.Prof')
 
 // Minutos que faltan para que este bicho vuelva a pagar a este jugador (0 = ya paga).
 function yadCooldownLeft(player, id) {
@@ -48,7 +49,9 @@ function yadMobCoins(event) {
   }
   if (Math.random() >= YAD_MOB_CHANCE) return
   if (YAD_MOB_COOLDOWN[id]) player.persistentData.putLong('yad_monedas_' + id, Date.now())
-  coins = $YadRelics.mobCoins(player, coins)
+  // Profesiones: Ingeniero y bicho morado no cobran; Astronauta, x2 en el espacio
+  coins = $YadProf.mobCoins(player, $YadRelics.mobCoins(player, coins))
+  if (coins < 1) return
   while (coins > 0) {
     let k = Math.min(64, coins)
     coins -= k
