@@ -116,6 +116,11 @@ hash = "8a48b9aef277dae61c31d6846fa92d85da9dd0ff07b8b51acbc8dbc27bbf9211"
 metafile = true
 
 [[files]]
+file = "mods/cosmetic-armor-reworked-forked.pw.toml"
+hash = "9ffb89daff898bb5b4068e5a84d41cfe277f94b561f6d3074e3ca4c7dfe0e623"
+metafile = true
+
+[[files]]
 file = "mods/craftpresence.pw.toml"
 hash = "6d0dee5bdf0c012f08be11ec9e1792719dc56067061e7d32c51ab136b580b22c"
 metafile = true
@@ -441,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyshop-1.0.0.jar"
-hash = "ddc182579ee55448c085bc8fb165af443b6a20da7a515620d4ae62c9ba178cc5"
+hash = "7c6156458dff0fd2d7a6f164045c0becf1921e768fd433d047e0023258e0de55"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -623,6 +628,15 @@ file = "config/corpse-server.toml"
 hash = "ccca6ca427eb813e81abe951caac1c37c8acc3fc55ba848eaef6bd2b303730c1"
 
 [[files]]
+file = "config/cosmeticarmorreworked-client.json"
+hash = "340cd61fabf60cf2f1a2199afb2cac891d567145823d80df25aa0984d9d13d75"
+preserve = true
+
+[[files]]
+file = "config/cosmeticarmorreworked-common.json"
+hash = "e9ae046049d8548ae9c96902aab751e97fed0fdae7b73aff712eefa5cdbaf05f"
+
+[[files]]
 file = "config/craftpresence.json"
 hash = "d9911daca36f47c7e2d83df248373123b545ddc0d6562d1452296f74b029c57e"
 
@@ -700,12 +714,12 @@ hash = "70b1672da4b500a31f1697568184efd9a2699bec5e5ba5323340c7995bbd52f6"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "20eceaee6f5d67e1648399002296546db11c33e566fff679b156abd28334bdcf"
+hash = "23a37844de51fc8e85c7f0e33a9e9f1b93672897792cdbd6880e318f86363bd7"
 preserve = true
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
-hash = "6a0c30dd5e5ddda743f7716c3b5df42936d542bc085ed6c67f9c9c7efe4f2008"
+hash = "1ef7f48b8c41dc3965c9ead4138e0f3a5711f36debdcbf1384460b818cee3256"
 
 [[files]]
 file = "config/ftbessentials.snbt"
@@ -1707,11 +1721,11 @@ preserve = true
 
 [[files]]
 file = "config/skyshop/professions.json"
-hash = "d8258feff7dabe046576fcbd869758c6f0261450c35656913da98e4500040450"
+hash = "337b1cd1001332abba0aac51770b2d71fe2268febdb9eb250554f87f7dd55fe2"
 
 [[files]]
 file = "config/skyshop/shop.json"
-hash = "539dda40ff641f0f7783dceefdc73371f530448d7333ce7f90b19f72849f6c43"
+hash = "6baf50eed82949c0fb846792c3eed9e4d1a025867262f059083093fc084104a7"
 
 [[files]]
 file = "config/voicechat/translations.properties"
@@ -1765,7 +1779,7 @@ hash = "b3f2f2c981747f6d1b21ac476d5f322ebcf50343e77ce837c2a58ee2f8fb2f66"
 
 [[files]]
 file = "kubejs/server_scripts/06_eventos.js"
-hash = "2f6d7a781c330cd8510a5700ec752134bc33bc16cda048270e48be27970fc4e6"
+hash = "cf99e5d21f42c3cef79c93e05548bc18a8a70d62f8c7bde249ad496dd8225a2a"
 
 [[files]]
 file = "kubejs/server_scripts/07_profesiones.js"

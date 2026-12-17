@@ -13,6 +13,9 @@
     "constructor_vida": -6,
     "ingeniero_dano": 0.7,
     "ingeniero_alcance": 0.5,
+    "ingeniero_radio": 5,
+    "ingeniero_velocidad": 0.5,
+    "ingeniero_estres": 2,
     "mago_regen": 0.1,
     "mago_dano_melee": 0.2,
     "astronauta_gravedad": -0.3,
@@ -160,13 +163,14 @@
         "Crear máquinas de Create"
       ],
       "ventajas": [
-        "+50% de rango de interacción"
+        "+50% de rango de interacción",
+        "Ves la información de Create (estrés, velocidad...) sin llevar las gafas"
       ],
       "desventajas": [
         "Los bichos que matas no sueltan dinero",
         "-30% de daño"
       ],
-      "maldicion": "No puedes quitarte ni soltar la wrench ni las gafas, ni siquiera al morir.",
+      "maldicion": "Las máquinas de Create a 5 bloques de ti trabajan un 50% más rápido, pero consumen el doble de estrés.",
       "dinero": "Vende máquinas de Create a la tienda",
       "restringe": [
         "create:mechanical_\\w+",
