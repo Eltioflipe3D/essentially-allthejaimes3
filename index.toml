@@ -446,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyshop-1.0.0.jar"
-hash = "784ba1664878a7806a213009d3f7c613b178e61e690c860d6af3cc01a79f0ca2"
+hash = "7b49cb76ef1b04dd18024fefbbf353eb64b0bfbc31cc1d89dca90552c08e573f"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -714,7 +714,7 @@ hash = "70b1672da4b500a31f1697568184efd9a2699bec5e5ba5323340c7995bbd52f6"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "5c9e3d39f76e60c4a61b9d44b65515ebc38460eca7a0e0f199ea5134f28e72fc"
+hash = "3519603784796462c5aaad1a4126501b4cb602b48c5d3e952152042a4ba11846"
 preserve = true
 
 [[files]]
