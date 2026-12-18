@@ -446,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyshop-1.0.0.jar"
-hash = "7b49cb76ef1b04dd18024fefbbf353eb64b0bfbc31cc1d89dca90552c08e573f"
+hash = "859db3f52aec512beb8af18aec23eaf990f7883370b0390ca114e8c37ea84289"
 
 [[files]]
 file = "mods/sodium.pw.toml"
@@ -714,7 +714,7 @@ hash = "70b1672da4b500a31f1697568184efd9a2699bec5e5ba5323340c7995bbd52f6"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "3519603784796462c5aaad1a4126501b4cb602b48c5d3e952152042a4ba11846"
+hash = "719c93a6e7b8524139f30d3c9f428b42126d462d14a8f328e544c26d7156c62a"
 preserve = true
 
 [[files]]
@@ -1667,7 +1667,7 @@ hash = "87c1277f6d6482fe60deea64e73b3de019c65c7b4b7d0ef08c79f0ab3db95173"
 
 [[files]]
 file = "config/Mekanism/general.toml"
-hash = "6a49a2810766c272012bf72aa298364b09a963d3d613515f3a591f3d103ed95d"
+hash = "a627f8a1be0d1c70d1726b74a360aae8b2d9f66f09e539faa738f1f147732d6b"
 
 [[files]]
 file = "config/Mekanism/generator-storage.toml"
@@ -1721,7 +1721,7 @@ preserve = true
 
 [[files]]
 file = "config/skyshop/professions.json"
-hash = "3f81412b20b2b9d22743a36f19a01fd59d088bf5d9609ed406903bb1f38e245b"
+hash = "2a5f8002bed94b5ead7fa3a916531a7b22e710c9d04ea60697ce413df675d771"
 
 [[files]]
 file = "config/skyshop/shop.json"
@@ -1779,7 +1779,7 @@ hash = "b3f2f2c981747f6d1b21ac476d5f322ebcf50343e77ce837c2a58ee2f8fb2f66"
 
 [[files]]
 file = "kubejs/server_scripts/06_eventos.js"
-hash = "cf99e5d21f42c3cef79c93e05548bc18a8a70d62f8c7bde249ad496dd8225a2a"
+hash = "52dc635f69939a8a1d1f4bf0b8ecc3f49b6dc29e0564af7c368c9e805964c7c2"
 
 [[files]]
 file = "kubejs/server_scripts/07_profesiones.js"

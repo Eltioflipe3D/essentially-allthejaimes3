@@ -17,16 +17,20 @@ PlayerEvents.loggedIn(event => {
       texto: 'Armas de Scorched Guns con propiedades y encantamientos en la tienda (/shop)'
     })
   }
+  lista.push({
+    titulo: '¡Nueva profesión: Custom!',
+    texto: 'Móntate tu propia clase con puntos, pasivas y una maldición (/profesion)'
+  })
   // las máquinas de gacha de la tienda están siempre
   lista.push({
-    titulo: 'Activo - ¡Máquinas de gacha!',
+    titulo: '¡Máquinas de gacha!',
     texto: '¡Visita la tienda (/shop) para verlas!!'
   })
   if (lista.length == 0) return
   let player = event.player
   player.tell(Text.gold(' ---- Eventos activos ----').bold())
   lista.forEach(e => {
-    player.tell(Text.yellow(e.titulo + ':'))
-    player.tell(Text.gray(' ' + e.texto).italic())
+    player.tell(Text.yellow(e.titulo).bold())
+    player.tell(Text.white(' ' + e.texto))
   })
 })

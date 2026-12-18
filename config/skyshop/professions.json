@@ -42,7 +42,9 @@
     "cocinero_vida": 20,
     "cocinero_fortuna": 2,
     "morado_por_minuto": 5,
-    "prob_maldicion": 0.2
+    "prob_maldicion": 0.2,
+    "chunks_gratis": 1,
+    "chunk_precio": 10
   },
   "municion_drops": [
     "scguns:powder_and_ball",
@@ -76,7 +78,6 @@
       "nombre": "Armero",
       "color": "9AA35B",
       "icono": "minecraft:crossbow",
-      "plazas": 1,
       "permiso": "kubejs:permiso_armas",
       "rol": "Craftea armas y munición. Da permisos para poder usar armas. Jorge dictador abajo dimisión",
       "habilita": [
@@ -107,7 +108,6 @@
       "nombre": "Mekánico",
       "color": "3FB8AF",
       "icono": "minecraft:redstone",
-      "plazas": 2,
       "permiso": "kubejs:permiso_minero_digital",
       "rol": "Craftea y usa máquinas del mekanism. Craftea el permiso para usar el digital miner",
       "habilita": [
@@ -136,7 +136,6 @@
       "nombre": "Constructor",
       "color": "FFAA33",
       "icono": "minecraft:brick",
-      "plazas": 2,
       "permiso": "",
       "rol": "Vuelo creativo que más quieres bro brrr",
       "habilita": [],
@@ -157,7 +156,6 @@
       "nombre": "Ingeniero",
       "color": "D9A441",
       "icono": "minecraft:clock",
-      "plazas": 2,
       "permiso": "",
       "rol": "El más inteligente, capaz de craftear las máquinas del create, ole",
       "habilita": [
@@ -185,7 +183,6 @@
       "nombre": "Mago",
       "color": "7B7BFF",
       "icono": "minecraft:enchanted_book",
-      "plazas": 2,
       "permiso": "kubejs:permiso_magia",
       "rol": "Crea y lanza hechizos, y da permiso a los demás para usarlos.",
       "habilita": [
@@ -218,7 +215,6 @@
       "nombre": "Astronauta",
       "color": "55AAFF",
       "icono": "minecraft:firework_rocket",
-      "plazas": 2,
       "permiso": "kubejs:permiso_espacial",
       "rol": "Construye los cohetes y decide quién sale del planeta.",
       "habilita": [
@@ -250,7 +246,6 @@
       "nombre": "Explorador",
       "color": "55E07A",
       "icono": "minecraft:compass",
-      "plazas": 2,
       "permiso": "",
       "rol": "Explora explora explora sal del pueblo sé libre",
       "habilita": [],
@@ -273,7 +268,6 @@
       "nombre": "Gladiador",
       "color": "FF5555",
       "icono": "minecraft:diamond_sword",
-      "plazas": 2,
       "permiso": "",
       "rol": "FORJA ARMAS CON PROPIEDADES ESPECIALES WHAAAT. además mete unos pepinacos increíble gg",
       "habilita": [
@@ -297,7 +291,6 @@
       "nombre": "Minero",
       "color": "5FE3E3",
       "icono": "minecraft:diamond_pickaxe",
-      "plazas": 2,
       "permiso": "kubejs:decreto_profundidad",
       "rol": "te gusta minar? pues toma fortuna bro y encima decides quién mina también",
       "habilita": [
@@ -329,8 +322,6 @@
       "corto": "Bicho morado",
       "color": "B45CE0",
       "icono": "",
-      "plazas": 2,
-      "doble": true,
       "permiso": "",
       "rol": "mando desconectado para lil bro",
       "habilita": [],
@@ -353,7 +344,6 @@
       "nombre": "Cocinero",
       "color": "FFE27A",
       "icono": "minecraft:rabbit_stew",
-      "plazas": 2,
       "permiso": "",
       "rol": "Lleva la cocina de Farmer's Delight. Su comida da efectos.",
       "habilita": [
@@ -378,6 +368,354 @@
         "farmersdelight:skillet",
         "farmersdelight:stove"
       ]
+    },
+    {
+      "id": "custom",
+      "nombre": "Custom",
+      "color": "FF9BE0",
+      "icono": "minecraft:nether_star",
+      "permiso": "",
+      "rol": "Móntatela tú: las ventajas gastan puntos y las desventajas te los dan.",
+      "habilita": [],
+      "ventajas": [],
+      "desventajas": [],
+      "maldicion": "",
+      "dinero": "",
+      "restringe": [],
+      "bloques": []
     }
-  ]
+  ],
+  "puntos": {
+    "_nota": "Clase custom. Cada paso de una estadística vale 1 punto. En las fijas: negativo = cuesta, positivo = da. tope_desventajas = máximo de puntos que pueden dar las desventajas (0 = sin tope).",
+    "iniciales": 4,
+    "tope_desventajas": 0,
+    "estadisticas": [
+      {
+        "id": "dano",
+        "nombre": "Daño",
+        "subir": 10,
+        "pasos_subir": 3,
+        "bajar": -10,
+        "pasos_bajar": 5,
+        "unidad": "%"
+      },
+      {
+        "id": "vel_ataque",
+        "nombre": "Velocidad de ataque (armas y melee)",
+        "subir": 10,
+        "pasos_subir": 5,
+        "bajar": -10,
+        "pasos_bajar": 5,
+        "unidad": "%"
+      },
+      {
+        "id": "vida",
+        "nombre": "Vida",
+        "subir": 1,
+        "pasos_subir": 5,
+        "bajar": -1,
+        "pasos_bajar": 5,
+        "unidad": " ♥"
+      },
+      {
+        "id": "recibido",
+        "nombre": "Resistencia al daño",
+        "subir": 10,
+        "pasos_subir": 3,
+        "bajar": -10,
+        "pasos_bajar": 5,
+        "unidad": "%"
+      },
+      {
+        "id": "fuego",
+        "nombre": "Resistencia al fuego",
+        "subir": 25,
+        "pasos_subir": 4,
+        "bajar": -25,
+        "pasos_bajar": 4,
+        "unidad": "%"
+      },
+      {
+        "id": "velocidad",
+        "nombre": "Velocidad",
+        "subir": 5,
+        "pasos_subir": 20,
+        "bajar": -5,
+        "pasos_bajar": 10,
+        "unidad": "%"
+      },
+      {
+        "id": "picado",
+        "nombre": "Velocidad de picado",
+        "subir": 10,
+        "pasos_subir": 5,
+        "bajar": -10,
+        "pasos_bajar": 5,
+        "unidad": "%"
+      },
+      {
+        "id": "rango",
+        "nombre": "Rango de interacción",
+        "subir": 20,
+        "pasos_subir": 5,
+        "bajar": -20,
+        "pasos_bajar": 4,
+        "unidad": "%"
+      },
+      {
+        "id": "gravedad",
+        "nombre": "Gravedad",
+        "subir": -15,
+        "pasos_subir": 4,
+        "bajar": 0,
+        "pasos_bajar": 0,
+        "unidad": "%",
+        "maximo": 50
+      },
+      {
+        "id": "hambre",
+        "nombre": "Hambre que gastas",
+        "subir": -10,
+        "pasos_subir": 5,
+        "bajar": 50,
+        "pasos_bajar": 2,
+        "unidad": "%"
+      },
+      {
+        "id": "mana",
+        "nombre": "Regeneración de maná",
+        "subir": 5,
+        "pasos_subir": 6,
+        "bajar": 0,
+        "pasos_bajar": 0,
+        "unidad": "%"
+      },
+      {
+        "id": "municion",
+        "nombre": "Probabilidad de no gastar munición",
+        "subir": 10,
+        "pasos_subir": 3,
+        "bajar": 0,
+        "pasos_bajar": 0,
+        "unidad": "%"
+      },
+      {
+        "id": "compra",
+        "nombre": "Precios al comprar en la tienda",
+        "subir": -1,
+        "pasos_subir": 30,
+        "bajar": 0,
+        "pasos_bajar": 0,
+        "unidad": "%"
+      },
+      {
+        "id": "tope",
+        "nombre": "Tope diario de ventas",
+        "subir": 20,
+        "pasos_subir": 5,
+        "bajar": 0,
+        "pasos_bajar": 0,
+        "unidad": " ¤",
+        "necesita": "comerciante"
+      }
+    ],
+    "fijas": [
+      {
+        "id": "vuelo",
+        "nombre": "Vuelo creativo",
+        "puntos": -15
+      },
+      {
+        "id": "forja_melee",
+        "nombre": "Permite: crear armas de diamante en adelante, y salen con propiedades",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "forja_armas",
+        "nombre": "Permite: crear y usar armas de fuego y munición, y salen con propiedades",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "fortuna_menas",
+        "nombre": "Fortuna II por defecto",
+        "puntos": -4
+      },
+      {
+        "id": "cocina",
+        "nombre": "Permite: cocinar cosas de Farmer's Delight, y salen con propiedades",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "comerciante",
+        "nombre": "Permite: vender a la tienda lo de todas las profesiones",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "forja_mekanism",
+        "nombre": "Permite: crear máquinas de Mekanism",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "magia",
+        "nombre": "Permite: lanzar y crear hechizos, y usar armadura de mago",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "forja_create",
+        "nombre": "Permite: crear máquinas de Create",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "cohetes",
+        "nombre": "Permite: crear cohetes e ir al espacio",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "netherita",
+        "nombre": "Permite: picar ancient debris y hacer lingotes de netherita",
+        "puntos": -5,
+        "permite": true
+      },
+      {
+        "id": "monedas_cofres",
+        "nombre": "x2 de monedas en cofres",
+        "puntos": -3
+      },
+      {
+        "id": "jetpack",
+        "nombre": "El jetpack no gasta combustible",
+        "puntos": -3
+      },
+      {
+        "id": "monedas_espacio",
+        "nombre": "x2 de monedas en el espacio",
+        "puntos": -2
+      },
+      {
+        "id": "rtp",
+        "nombre": "/rtp cada 30 segundos",
+        "puntos": -2
+      },
+      {
+        "id": "vision",
+        "nombre": "Visión nocturna permanente",
+        "puntos": -2
+      },
+      {
+        "id": "exp_muerte",
+        "nombre": "No pierdes experiencia al morir",
+        "puntos": -2
+      },
+      {
+        "id": "escalon",
+        "nombre": "Subes un bloque sin saltar",
+        "puntos": -1
+      },
+      {
+        "id": "exp_menas",
+        "nombre": "+100% de experiencia de las menas",
+        "puntos": -1
+      },
+      {
+        "id": "gafas",
+        "nombre": "Ves la información de Create sin las gafas",
+        "puntos": -1
+      },
+      {
+        "id": "agua",
+        "nombre": "Respiras bajo el agua",
+        "puntos": -1
+      },
+      {
+        "id": "espera_ataque",
+        "nombre": "2 segundos de espera entre ataques con cualquier arma",
+        "puntos": 5
+      },
+      {
+        "id": "sin_armadura_encantada",
+        "nombre": "No puedes llevar armadura encantada",
+        "puntos": 6
+      },
+      {
+        "id": "sin_menas",
+        "nombre": "Las menas no te sueltan nada",
+        "puntos": 4
+      },
+      {
+        "id": "solo_melee",
+        "nombre": "Las armas de fuego y los hechizos no hacen daño",
+        "puntos": 4
+      },
+      {
+        "id": "sin_dinero_bichos",
+        "nombre": "Los bichos que matas no sueltan dinero",
+        "puntos": 4
+      },
+      {
+        "id": "sin_lootr",
+        "nombre": "No puedes abrir cofres de Lootr",
+        "puntos": 6
+      },
+      {
+        "id": "sin_vanilla",
+        "nombre": "No puedes comer comida de vanilla",
+        "puntos": 2
+      },
+      {
+        "id": "sin_dimensiones",
+        "nombre": "No puedes pisar otras dimensiones fuera del Overworld",
+        "puntos": 5
+      }
+    ],
+    "incompatibles": [
+      [
+        "dano-",
+        "solo_melee"
+      ],
+      [
+        "espera_ataque",
+        "vel_ataque"
+      ],
+      [
+        "sin_menas",
+        "fortuna_menas"
+      ],
+      [
+        "sin_menas",
+        "exp_menas"
+      ],
+      [
+        "sin_lootr",
+        "monedas_cofres"
+      ],
+      [
+        "solo_melee",
+        "forja_armas"
+      ],
+      [
+        "sin_menas",
+        "maldicion_minero"
+      ],
+      [
+        "velocidad-",
+        "vuelo"
+      ],
+      [
+        "sin_dimensiones",
+        "cohetes"
+      ]
+    ],
+    "maldiciones_prohibidas": [
+      "mecanico"
+    ],
+    "permite_extra": 2
+  }
 }
